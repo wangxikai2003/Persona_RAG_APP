@@ -1,0 +1,167 @@
+:root {
+  /* Kai_RAGAgent_Frontend · shadcn 浅色对齐：边框/muted 更接近参考稿 */
+  --bg: #ffffff;
+  --card: #ffffff;
+  --line: #ebebef;
+  --text: #0f172a;
+  --muted: #71717a;
+  --label-slate: #374151;
+  --primary: #111111;
+  --accent: #f9fafb;
+  --surface-muted: #f3f4f6;
+  --surface-input: #f9fafb;
+  --surface-subtle: #fafafa;
+  --kai-canvas: #f9fafb;
+  --surface-graph: #fdfdfd;
+  --line-strong: #d1d5db;
+  --text-subtle: #4b5563;
+  --danger: #b91c1c;
+  --rag-text: #0f766e;
+  --rag-bg: #ecfdf5;
+  --rag-line: #a7f3d0;
+  --on-primary: #ffffff;
+  --live: #dc2626;
+  --recording-dot: #ef4444;
+  --dot-idle: #9ca3af;
+  --roro-surface: #fef2f2;
+  --roro-border: #fecaca;
+  --roro-text: #7f1d1d;
+  --roro-code-bg: #fee2e2;
+  --roro-muted: #991b1b;
+  --roro-dismiss-border: #fca5a5;
+  --insight-bg: #e0e7ff;
+  --insight-text: #3730a3;
+  --composer-warn: #fef3c7;
+  --placeholder-mute: #a1a1aa;
+  --ok-text: #047857;
+  --ok-live: #22c55e;
+  --status-running: #b45309;
+  --badge-warn-bg: #ffedd5;
+  --badge-warn-fg: #9a3412;
+  --badge-success-bg: #d1fae5;
+  --badge-success-fg: #065f46;
+  --shadow-tab: 0 1px 2px rgba(17, 24, 39, 0.06);
+  --tab-active-ring: rgba(17, 24, 39, 0.1);
+  --header-height: 64px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 禁用整页 document 纵向滚动：内容仅在各 Tab 内部分区滚动 */
+html {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--kai-canvas);
+  color: var(--text);
+  font-size: 14px;
+}
+
+#app {
+  height: 100%;
+  max-height: 100dvh;
+  overflow: hidden;
+}
+
+.app-shell {
+  height: 100%;
+  max-height: 100dvh;
+  display: grid;
+  grid-template-rows: var(--header-height) minmax(0, 1fr);
+  min-height: 0;
+}
+
+.app-main {
+  overflow: hidden;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+}
+
+/** 占位：单列子项撑满可视区剩余高度（各 Tab 根节点） */
+.tab-viewport {
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.tab-viewport > * {
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.app-bg {
+  background: var(--kai-canvas);
+}
+
+.font-mono-kai {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.section-subtitle {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 6px 0 0;
+}
+
+.btn {
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  border-color: #c8ccd3;
+}
+
+.btn.primary {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--primary);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  border-radius: 999px;
+  padding: 3px 9px;
+  background: #eef2ff;
+  color: #3730a3;
+}

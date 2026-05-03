@@ -1,0 +1,58 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Env（根目录与后端）
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python / 构建产物
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Tab1 ASR / Whisper 等本地下载权重
+backend/.cache/
+
+# ChromaDB 持久化 · 向量与嵌入缓存
+backend/data/chroma/
+backend/data/chromadb/
+
+# 结构化库注册表与用户上传文档原文 · SQLite 业务库（仅本地）
+backend/data/databases.json
+backend/data/db_documents/
+backend/data/db_sqlite/
+backend/data/**/*.sqlite
+backend/data/**/*.sqlite3
+
+# Structured Data registry (local only; pytest used to pollute the tracked copy)
+# （databases.json 已在上文列出）
